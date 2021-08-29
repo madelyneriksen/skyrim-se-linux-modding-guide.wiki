@@ -1,0 +1,1 @@
+> Open a terminal > type protontricks --gui > select "Skyrim SE" in the drop down > "Select the default wineprefix" > "Install a Windows DLL or component" > select "d3dcompiler_47" and click Ok, after this just follow along until it gets back to the screen where you select what to install, and click cancel until it closes protontricks gui."
